@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>SmartFit Wellness Centre</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <!-- jQuery Mobile CSS & JS (via CDN) -->
+  <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+  <script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
+  <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+  <!-- Custom Styles -->
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+    .center {
+      text-align: center;
+    }
+    .logo {
+      width: 150px;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ========================= HOME PAGE ========================= -->
+<div data-role="page" id="home">
+
+  <div data-role="header" data-theme="b">
+    <h1>SmartFit Wellness</h1>
+  </div>
+
+  <div role="main" class="ui-content center">
+    <img src="C:\Users\USER\OneDrive\Desktop\PBA\fitness.png.png" alt="SmartFit Logo" class="logo">
+    <p>Welcome to SmartFit Wellness Centre! Your health, our priority.</p>
+
+    <a href="#services" data-role="button" data-transition="slide">View Services</a>
+    <a href="#contact" data-role="button" data-transition="flip">Contact Us</a>
+  </div>
+
+  <div data-role="footer" data-theme="b">
+    <h4>© 2025 SmartFit Wellness Centre</h4>
+  </div>
+</div>
+
+
+<!-- ========================= SERVICES PAGE ========================= -->
+<div data-role="page" id="services">
+
+  <div data-role="header" data-add-back-btn="true" data-theme="b">
+    <h1>Our Services</h1>
+  </div>
+
+  <div role="main" class="ui-content">
+
+    <ul data-role="listview" data-inset="true">
+      <li>
+        <img src="C:\Users\USER\OneDrive\Desktop\PBA\yoga.png.png" alt="Yoga Class">
+        <h2>Yoga Class</h2>
+        <p>RM50 / session</p>
+      </li>
+      <li>
+        <img src="C:\Users\USER\OneDrive\Desktop\PBA\massage.png.png" alt="Massage Therapy">
+        <h2>Massage Therapy</h2>
+        <p>RM80 / hour</p>
+      </li>
+      <li>
+        <img src="C:\Users\USER\OneDrive\Desktop\PBA\training.png.png" alt="Personal Training">
+        <h2>Personal Training</h2>
+        <p>RM120 / session</p>
+      </li>
+    </ul>
+
+    <a href="#home" data-role="button" data-icon="home" data-transition="slideup">Back to Home</a>
+
+  </div>
+
+  <div data-role="footer" data-theme="b">
+    <h4>SmartFit Wellness Services</h4>
+  </div>
+</div>
+
+
+<!-- ========================= CONTACT PAGE ========================= -->
+<div data-role="page" id="contact">
+
+  <div data-role="header" data-add-back-btn="true" data-theme="b">
+    <h1>Contact Us</h1>
+  </div>
+
+  <div role="main" class="ui-content center">
+    <p>We'd love to hear from you!</p>
+
+    <a href="tel:+60123456789" data-role="button" data-icon="phone">Call Us</a>
+    <a href="mailto:info@smartfit.com" data-role="button" data-icon="mail">Email Us</a>
+    <a href="https://maps.google.com/?q=SmartFit+Wellness+Centre" target="_blank" data-role="button" data-icon="location">View Map</a>
+
+    <br>
+    <img src="C:\Users\USER\OneDrive\Desktop\PBA\fitness.png.png" alt="SmartFit Logo" style="width:100px; margin-top:10px;">
+  </div>
+
+  <div data-role="footer" data-theme="b">
+    <h4>© 2025 SmartFit Wellness</h4>
+  </div>
+</div>
+
+</body>
+</html>
